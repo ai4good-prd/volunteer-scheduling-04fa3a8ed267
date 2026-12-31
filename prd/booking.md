@@ -6,7 +6,7 @@
 }
 ---
 
-Volunteers book themselves a week ahead.
+Volunteers book themselves a month ahead.
 <!-- sources: ["Discovery revision 2"] -->
 
 The rota is a spreadsheet.
